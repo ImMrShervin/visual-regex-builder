@@ -26,6 +26,7 @@ export const PATTERN_PRESETS: PatternPreset[] = [
     sampleInput: "name@example.com",
     category: "Contact",
   },
+  
   {
     id: "phone-intl",
     name: "International phone",
@@ -34,6 +35,7 @@ export const PATTERN_PRESETS: PatternPreset[] = [
     sampleInput: "+14155552671",
     category: "Contact",
   },
+  
   {
     id: "phone-ir",
     name: "Iranian mobile",
@@ -42,6 +44,7 @@ export const PATTERN_PRESETS: PatternPreset[] = [
     sampleInput: "09123456789",
     category: "Contact",
   },
+  
   {
     id: "slug",
     name: "URL slug",
@@ -50,6 +53,7 @@ export const PATTERN_PRESETS: PatternPreset[] = [
     sampleInput: "my-blog-post-42",
     category: "Web",
   },
+  
   {
     id: "ipv4",
     name: "IPv4 address",
@@ -58,6 +62,7 @@ export const PATTERN_PRESETS: PatternPreset[] = [
     sampleInput: "192.168.1.1",
     category: "Web",
   },
+  
   {
     id: "hex-color",
     name: "Hex color",
@@ -66,6 +71,7 @@ export const PATTERN_PRESETS: PatternPreset[] = [
     sampleInput: "#1a2b3c",
     category: "Web",
   },
+  
   {
     id: "integer",
     name: "Integer",
@@ -74,6 +80,7 @@ export const PATTERN_PRESETS: PatternPreset[] = [
     sampleInput: "-1234",
     category: "Numbers",
   },
+  
   {
     id: "decimal",
     name: "Decimal number",
@@ -82,6 +89,7 @@ export const PATTERN_PRESETS: PatternPreset[] = [
     sampleInput: "3.14159",
     category: "Numbers",
   },
+  
   {
     id: "thousands",
     name: "Number with commas",
@@ -90,6 +98,7 @@ export const PATTERN_PRESETS: PatternPreset[] = [
     sampleInput: "1,234,567",
     category: "Numbers",
   },
+  
   {
     id: "date-iso",
     name: "Date (YYYY-MM-DD)",
@@ -98,6 +107,7 @@ export const PATTERN_PRESETS: PatternPreset[] = [
     sampleInput: "2026-07-02",
     category: "Dates & Time",
   },
+  
   {
     id: "time-24h",
     name: "Time (24-hour)",
@@ -106,6 +116,7 @@ export const PATTERN_PRESETS: PatternPreset[] = [
     sampleInput: "23:45",
     category: "Dates & Time",
   },
+  
   {
     id: "username",
     name: "Username",
@@ -114,6 +125,7 @@ export const PATTERN_PRESETS: PatternPreset[] = [
     sampleInput: "cool_user42",
     category: "Identifiers",
   },
+  
   {
     id: "password-strong",
     name: "Strong password",
@@ -122,6 +134,7 @@ export const PATTERN_PRESETS: PatternPreset[] = [
     sampleInput: "Sup3rSecret",
     category: "Identifiers",
   },
+  
   {
     id: "national-id-ir",
     name: "Iranian national ID",
@@ -130,6 +143,7 @@ export const PATTERN_PRESETS: PatternPreset[] = [
     sampleInput: "0012345678",
     category: "Identifiers",
   },
+  
   {
     id: "uuid",
     name: "UUID v4",
